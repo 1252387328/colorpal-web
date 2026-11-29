@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Colorpal — Find your harmony</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="./">◒ Colorpal<span>Color, in good company.</span></a><button id="theme-toggle" type="button" aria-pressed="false">Dark mode</button></header>
+  <main>
+    <section class="intro" aria-labelledby="title"><p class="eyebrow">A LITTLE COLOR GOES A LONG WAY</p><h1 id="title">Find your next harmony.</h1><p>Start with a color. Explore the possibilities. Make something beautiful.</p></section>
+    <section class="controls" aria-label="Palette controls">
+      <div class="base-control"><label for="base-color">Base color</label><div class="color-inputs"><input id="base-color" type="color" value="#6366F1" aria-label="Choose base color"><input id="base-hex" type="text" value="#6366F1" maxlength="7" spellcheck="false" aria-label="Base color hex" aria-describedby="hex-help"></div><small id="hex-help">Use a 3- or 6-digit hex color.</small></div>
+      <div class="harmony-control"><label for="harmony">Color harmony</label><select id="harmony"><option value="complementary">Complementary</option><option value="analogous">Analogous</option><option value="triadic">Triadic</option><option value="split">Split-Complementary</option><option value="monochrome">Monochrome</option><option value="tetradic">Tetradic</option></select></div>
+      <button id="random" class="primary" type="button">↻ Random palette</button>
+    </section>
+    <section aria-label="Generated palette"><div class="section-heading"><h2>Your palette</h2><p>Click a color to copy · Lock your favorites · <kbd>Space</kbd> to shuffle</p></div><div id="palette" class="palette"></div><p class="contrast-note">Contrast against white and black: AA ≥ 4.5:1 · AAA ≥ 7:1 (normal text). Fail &lt; 4.5:1.</p></section>
+    <section class="export" aria-labelledby="export-title"><div class="section-heading"><div><h2 id="export-title">Ready for your stylesheet</h2><p>Five colors. Endless possibilities.</p></div><button id="copy-css" type="button">Copy CSS</button></div><pre><code id="css-output"></code></pre></section>
+  </main>
+  <footer>Made for curious creatives. Built on color theory.</footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
